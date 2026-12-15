@@ -2,6 +2,11 @@
 .env
 .env.*
 !.env.example
+secrets/*
+!secrets/.env.example
+
+# Base vectorial local (se regenera al indexar)
+base_vectorial*/
 
 # Python
 .venv/

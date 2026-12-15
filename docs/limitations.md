@@ -17,4 +17,5 @@ El sistema se despliega en **staging**, no en producción. Este documento crece 
 | Clase | Limitación |
 |---|---|
 | 7 | Almacenamiento en memoria: los datos se pierden al reiniciar el backend (se reemplaza en la clase 8). |
+| 7 | El Agente B escribe en Gmail y Calendar tras un `SI` en su terminal, fuera del control del backend (se reemplaza en la clase 10). |
 | 7 | Identidad temporal por cabecera `X-User-Id`; no es un control de seguridad (se reemplaza en la clase 10). |

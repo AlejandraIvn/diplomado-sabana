@@ -29,7 +29,7 @@ El modelo propone; el backend valida, decide y ejecuta. Ningún control de permi
 - Python 3.12, fijado en `.python-version` de `ai/` y `backend/`.
 - Entornos y dependencias con uv: `uv add`, `uv add --dev`, `uv sync`, `uv run`. No se usan `pip install`, `python -m venv` ni `requirements.txt`.
 - Cada módulo tiene su `pyproject.toml` y su `uv.lock`. Los archivos de bloqueo se versionan y no se actualizan durante el curso sin acuerdo docente.
-- `ai/` no se empaqueta: el paquete `ai` se importa desde la raíz del repositorio (`uv run --project ai python -m ai.<modulo>`).
+- `ai/` no se empaqueta: sus programas se ejecutan desde la carpeta `ai/` (`uv run python <programa>.py`). Usa exactamente Python 3.12.
 
 ## API
 
@@ -49,3 +49,4 @@ El modelo propone; el backend valida, decide y ejecuta. Ningún control de permi
 | Clase | Cambio |
 |---|---|
 | 0 | Versión inicial: reglas base, fronteras, uv y Python 3.12. |
+| 7 | Capa de IA en `ai/`. Cambio de frontera propuesto, pendiente de acuerdo: [0001](docs/decisions/0001-capa-ia-por-a2a.md). |

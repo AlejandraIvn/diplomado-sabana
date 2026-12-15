@@ -74,6 +74,8 @@ Las carpetas existen desde el inicio. Cada clase llena las suyas; la columna ind
 ```
 diplomado-sabana/
 ├── ai/                          Módulo I · IA (Oscar)
+│   ├── chat.py, Intro*.py ...   programas de cada clase (ver ai/README.md)   clases 1–5
+│   ├── *_Teach/                 laboratorio multiagente completo             clase 6
 │   ├── agents/                  agente básico, supervisor                    clases 1, 5
 │   ├── tools/                   funciones deterministas con Pydantic         clase 1
 │   ├── rag/                     ingest, index, retrieve, agentic             clase 2
@@ -189,14 +191,14 @@ Con la identidad temporal de desarrollo, cada petición lleva la cabecera `X-Use
 
 ### 3. Motor de IA (clases 1–6)
 
-El paquete `ai` se importa desde la raíz del repositorio, así que estos comandos se ejecutan **desde la raíz**:
-
 ```bash
-uv sync --project ai
-uv run --project ai python -m ai.run "Revisa SOL-014"     # ejecución local
-uv run --project ai python -m ai.evals.run_eval           # suite de evaluación
-uv run --project ai pytest ai/tests
+cd ai
+uv sync
+cp secrets/.env.example secrets/.env     # completa tus claves; nunca se versiona
+uv run python chat.py                    # primera prueba
 ```
+
+Programas por clase, agentes y problemas frecuentes: [`ai/README.md`](ai/README.md).
 
 ### 4. Frontend (desde la clase 13)
 
