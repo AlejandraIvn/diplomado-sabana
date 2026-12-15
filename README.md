@@ -31,7 +31,7 @@ Todos los datos son **sintéticos**. No se usan datos personales reales (Ley 158
 |---|---|---|---|---|
 | IA: motor agéntico | 1–6 | Oscar Rodríguez | [`ai/`](ai/) | I. Motor agéntico evaluado (clase 6) |
 | Backend e integración | 7–12 | David Guasca | [`backend/`](backend/) | II. API operativa (clase 12) |
-| Frontend y despliegue | 13–18 | Adrián Gil | [`frontend/`](frontend/), [`infrastructure/`](infrastructure/) | III. Aplicación en staging (clase 18) |
+| Frontend y despliegue | 13–18 | Adrián Gil | [`frontend/`](frontend/), `infrastructure/` | III. Aplicación en staging (clase 18) |
 
 Los tres módulos se coordinan a través de [`contracts/`](contracts/). Un cambio en un contrato requiere acuerdo de los tres docentes y queda registrado en [`docs/decisions/`](docs/decisions/).
 
@@ -69,7 +69,7 @@ Detalle completo en [`docs/architecture/`](docs/architecture/).
 
 ## Estructura del repositorio
 
-Las carpetas existen desde el inicio. Cada clase llena las suyas; la columna indica cuándo.
+Esta es la estructura prevista. Cada carpeta se crea en la clase que la necesita; la columna indica cuándo.
 
 ```
 diplomado-sabana/
@@ -142,7 +142,7 @@ diplomado-sabana/
 └── README.md
 ```
 
-Las carpetas que todavía no tienen contenido llevan un `.gitkeep`, un archivo vacío que solo sirve para que Git (y GitHub) las conserve. Se borra cuando la clase agrega el primer archivo a la carpeta.
+Si una carpeta de la lista no aparece en el repositorio, es porque su clase todavía no ha llegado.
 
 ---
 
